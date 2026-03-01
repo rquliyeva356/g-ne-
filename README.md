@@ -1,1 +1,2 @@
-# g-ne-
+# güneş 
+İlk git tapşırığım
